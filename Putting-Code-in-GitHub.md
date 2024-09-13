@@ -1,0 +1,1 @@
+Basically put everything in TeamCode/src/main/java/org/firstinspires/ftc/teamcode
