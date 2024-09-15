@@ -1,1 +1,2 @@
-Basically put everything in TeamCode/src/main/java/org/firstinspires/ftc/teamcode
+Make a folder called something like (*yourname*-contributions)
+Put your classes in it
